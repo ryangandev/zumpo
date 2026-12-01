@@ -33,12 +33,12 @@
     "audio:check": "node tools/audio/check.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^26.6.4",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
     "ajv": "^8.20.0",
-    "concurrently": "^10.0.6",
-    "oxlint": "^1.75.0",
-    "prettier": "^3.9.6",
+    "concurrently": "^10.0.7",
+    "oxlint": "^1.95.0",
+    "prettier": "^3.10.1",
     "typescript": "^7.0.2"
   },
   "allowScripts": {
