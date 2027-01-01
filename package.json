@@ -33,13 +33,13 @@
     "audio:check": "node tools/audio/check.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^26.6.4",
-    "ajv": "^8.20.0",
-    "concurrently": "^10.0.6",
-    "oxlint": "^1.75.0",
-    "prettier": "^3.9.6",
-    "typescript": "^7.0.2"
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "ajv": "^8.21.0",
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.100.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
   },
   "allowScripts": {
     "fsevents": false
